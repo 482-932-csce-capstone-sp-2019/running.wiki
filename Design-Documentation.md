@@ -22,3 +22,6 @@ Interaction/Process
         * Music with a low BPM to indicate when the user needs to slow down
 
         * Music with a moderate BPM to indicate when the user is in a proper pace window
+
+4. Application runs until the user either completes their run or presses the stop run button
+
