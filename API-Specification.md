@@ -1,2 +1,2 @@
-Spotify Beta SDK
-Google Fused Location API
+* Spotify Beta SDK
+* Google Fused Location API
