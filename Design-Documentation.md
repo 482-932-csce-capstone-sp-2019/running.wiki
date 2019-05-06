@@ -25,4 +25,5 @@ Interaction/Process
 
 4. Application runs until the user either completes their run or presses the stop run button
 
-[[https://github.com/482-932-csce-capstone-sp-2019/running/blob/master/Pace-ify_Image.png]]
+[[https://github.com/482-932-csce-capstone-sp-2019/running/blob/master/Pace-ify_Image_1.png]]
+[[https://github.com/482-932-csce-capstone-sp-2019/running/blob/master/Pace-ify_Image_2.png]]
