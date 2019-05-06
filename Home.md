@@ -1,4 +1,6 @@
-Welcome to the running wiki! Pace-ify is an android application designed to assist runners in maintaining or achieving a desired pace on their run. To do so, there are two forms of feedback provided to the user during the running session
+Welcome to the running wiki!
+
+Pace-ify is an android application designed to assist runners in maintaining or achieving a desired pace on their run. To do so, there are two forms of feedback provided to the user during the running session
 * Active - Haptic (Vibrations)
 * Passive - Aural (Music)
 
