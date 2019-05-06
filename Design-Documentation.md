@@ -1,7 +1,7 @@
 Components
-1. Android Phone
+1. Android Phone (Nexus 5 running Marshmallow)
 2. Bluetooth Headphones
-3. Phone Arm Sleeve
+3. Running Armband
 
 Interaction/Process
 1. User inputs the desired mile pace and desired distance, as well as can toggle on and off aural or haptic feedbacks
