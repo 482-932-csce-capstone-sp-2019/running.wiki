@@ -5,4 +5,13 @@ Components
 
 Interaction/Process
 1. User inputs the desired mile pace and desired distance, as well as can toggle on and off aural or haptic feedbacks
-2. One the user presses start run, 
+2. Once the user presses start run, the music and haptic feedback begins
+3. Criteria for feedback:
+* Haptic (Vibrations) - In 10 second intervals
+    ○ A quick 3 vibrations to indicate when the user needs to speed up
+    ○ A slow 3 vibrations to indicate when the user needs to slow down
+    ○ No feedback is given when the user is within a proper pace window
+* Aural (Music) - In 60 second intervals
+    ○ Music with a high BPM to indicate when the user needs to speed up
+    ○ Music with a low BPM to indicate when the user needs to slow down
+    ○ Music with a moderate BPM to indicate when the user is in a proper pace window
